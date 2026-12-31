@@ -3,48 +3,66 @@
 
 ### Discover More About Yourself.
 
-WriteWise offers personalised handwriting-based interpretations for entertainment and personal interest.
+Welcome to **WriteWise** — a personalised handwriting interpretation service designed for entertainment and personal interest.
 
-## About Us
-
-We provide a simple and personalised experience. Share your handwriting sample with us and receive a digital interpretation.
-
-## Our Service
-
-- Personalised handwriting-based interpretation
-- Simple WhatsApp ordering
-- Digital report delivery
-- Customer support through email and WhatsApp
-
-## Pricing
-
-**₹200 per report**
-
-## How It Works
-
-1. Contact WriteWise through WhatsApp.
-2. Share your handwriting sample.
-3. Complete the payment after receiving payment instructions.
-4. Receive your digital report through WhatsApp or email.
-
-## Contact Us
-
-**Email:** writewise.reports@gmail.com
-
-**WhatsApp:** +91 9008130752
-
-## Disclaimer
-
-Handwriting-based personality interpretation is not scientifically validated. Our reports are intended for entertainment and personal interest only. They are not psychological assessments, medical advice, or reliable measures of personality.
-
-## Privacy
-
-Customer handwriting samples and personal information should be shared privately through our designated communication channels and must not be published in this repository.
-
-## Website
-
-Official WriteWise website hosted using GitHub Pages.
+We provide a simple experience where you can share your handwriting sample and receive a personalised digital interpretation.
 
 ---
 
+## 🌟 About WriteWise
+
+Every person is unique. WriteWise offers a personalised way to explore handwriting through an individual interpretation.
+
+Our goal is to make the experience simple, accessible and enjoyable.
+
+## ✨ Our Services
+
+- Personalised handwriting-based interpretations
+- Easy WhatsApp ordering
+- Digital report delivery
+- Customer support through WhatsApp and email
+
+## 💜 How It Works
+
+1. Contact WriteWise through WhatsApp.
+2. Share a clear photograph of your handwriting privately.
+3. Receive payment instructions.
+4. Complete the payment.
+5. Receive your digital report through WhatsApp or email.
+
+## 💰 Pricing
+
+**Personalised Handwriting Report: ₹200**
+
+## 📩 Contact Information
+
+**Business Email:**  
+writewise.reports@gmail.com
+
+**WhatsApp:**  
++91 9008130752
+
+## 🌐 Official Website
+
+https://writewisereports.github.io/Writewise/
+
+## 🔒 Privacy
+
+- Handwriting samples should be shared privately.
+- Customer information should not be published in this repository.
+- Customer samples should only be retained as long as necessary to provide the service.
+- Customers can contact us about deletion of their submitted information.
+
+## ⚠️ Disclaimer
+
+Handwriting-based personality interpretation is not scientifically validated.
+
+WriteWise reports are intended for entertainment and personal interest only. They are not psychological assessments, medical advice or reliable measures of someone's personality, abilities or future.
+
+---
+
+## © Copyright
+
 © 2026 WriteWise. All rights reserved.
+
+**WriteWise — A Personalised Experience.**
