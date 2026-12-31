@@ -162,6 +162,9 @@ message.textContent = "";
 try {
 const response = await fetch(FUNCTION_URL, {
 method: "POST",
+headers: {
+"apikey": "YOUR_PUBLISHABLE_KEY"
+},
 body: new FormData(form)
 });
 
