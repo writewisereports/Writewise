@@ -1,250 +1,186 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#21163e">
-<meta name="description" content="WriteWise offers personalised handwriting-based interpretations for entertainment and personal interest.">
-<title>WriteWise | Discover More About You</title>
-
+<title>WriteWise | Discover Your Writing</title>
+<meta name="description" content="Explore your handwriting with a personalised WriteWise report.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#211b35;background:#fff;line-height:1.65}
-:root{--purple:#7048df;--dark:#21163e;--light:#f7f5ff;--muted:#77728a}
-header{height:76px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee;position:sticky;top:0;background:white;z-index:10}
-.logo{font-size:27px;font-weight:800;color:var(--purple);letter-spacing:-1px}
-nav{display:flex;gap:27px;align-items:center}
-nav a{color:var(--dark);text-decoration:none;font-size:14px;font-weight:600}
-nav a:hover{color:var(--purple)}
-.btn{display:inline-block;background:var(--purple);color:white;padding:13px 23px;border-radius:9px;text-decoration:none;font-weight:bold;border:0;cursor:pointer;transition:.2s}
-.btn:hover{background:#5330bd;transform:translateY(-2px)}
-.hero{min-height:590px;padding:85px 9%;display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center;background:linear-gradient(130deg,#f9f7ff,#eee9ff)}
-.tag{color:var(--purple);font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(42px,6vw,67px);line-height:1.1;margin:20px 0;letter-spacing:-2px}
-.hero p{color:var(--muted);font-size:17px;max-width:510px}
-.actions{display:flex;gap:13px;margin-top:30px;flex-wrap:wrap}
-.secondary{color:var(--purple);background:white;border:1px solid #ddd4ff}
-.art{background:white;padding:28px;border-radius:22px;box-shadow:0 25px 70px #3d28601a;transform:rotate(2deg)}
-.paper{background:#fffdf8;border:1px solid #eee8dc;border-radius:12px;padding:40px 28px;min-height:280px;font-family:Georgia,serif;font-size:23px;font-style:italic;color:#514b60;line-height:2}
-.paper small{display:block;font-family:Arial,sans-serif;font-style:normal;font-size:11px;color:var(--purple);margin-top:25px;letter-spacing:1px}
-section{padding:85px 9%}
-.heading{text-align:center;max-width:650px;margin:0 auto 45px}
-.heading h2{font-size:36px;line-height:1.2;margin:13px 0}
-.heading p{color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{padding:30px;border:1px solid #eeeafa;border-radius:16px;background:white;transition:.2s}
-.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #30205212}
-.number{font-size:30px;font-weight:800;color:var(--purple);margin-bottom:12px}
-.card h3{margin-bottom:8px}
-.card p{font-size:14px;color:var(--muted)}
-.soft{background:var(--light)}
-.steps{max-width:750px;margin:auto}
-.step{display:flex;gap:20px;padding:21px 0;border-bottom:1px solid #e9e5f3}
-.step span{min-width:42px;height:42px;border-radius:50%;background:#eae4ff;color:var(--purple);display:grid;place-items:center;font-weight:bold}
-.step p{font-size:14px;color:var(--muted)}
-.price-card{max-width:450px;margin:auto;padding:42px;text-align:center;background:white;border:1px solid #e9e2ff;border-radius:20px;box-shadow:0 15px 45px #48308a12}
-.price{font-size:55px;color:var(--purple);font-weight:800;margin:12px 0}
-.price-card p{color:var(--muted);margin-bottom:24px}
-.disclaimer{max-width:800px;margin:25px auto 0;padding:18px;border-radius:10px;background:#f0edfa;color:#5f5874;font-size:13px;text-align:center}
-.contact{background:var(--dark);color:white;text-align:center}
-.contact h2{font-size:38px;margin:12px 0}
-.contact p{color:#c6c1d6;margin:12px auto 25px}
-.email{color:white;display:inline-block;margin-top:22px}
-footer{padding:28px 8%;text-align:center;color:var(--muted);font-size:13px}
-footer .logo{margin-bottom:8px}
-@media(max-width:750px){
-header{padding:0 5%;height:68px}
-nav{gap:12px}
-nav a:not(.btn){display:none}
-.hero{grid-template-columns:1fr;padding:65px 7%}
-.art{max-width:460px}
-section{padding:65px 7%}
-.cards{grid-template-columns:1fr}
-.heading h2{font-size:30px}
-}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#faf9ff;color:#211b35}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:white}
+.logo{font-size:25px;font-weight:800;color:#7045d8}
+nav a{margin-left:20px;text-decoration:none;color:#403653;font-size:14px}
+.hero{padding:75px 8%;text-align:center;background:linear-gradient(135deg,#eee7ff,#faf8ff)}
+.tag{display:inline-block;padding:9px 16px;background:white;border-radius:30px;color:#7045d8;font-size:13px}
+h1{font-size:clamp(36px,6vw,58px);margin:25px 0 15px;line-height:1.1}
+.hero p{max-width:600px;margin:auto;color:#645c73;line-height:1.7}
+.btn{display:inline-block;background:#7045d8;color:white;padding:15px 27px;border-radius:9px;text-decoration:none;border:0;font-weight:bold;cursor:pointer;margin-top:25px}
+section{padding:65px 8%}
+.heading{text-align:center;font-size:32px;margin-bottom:14px}
+.sub{text-align:center;color:#777083;line-height:1.6;margin-bottom:35px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:white;padding:27px;border-radius:16px;border:1px solid #eee9f7}
+.card .symbol{font-size:30px;margin-bottom:15px}
+.card h3{margin-bottom:12px}
+.card p{color:#777083;line-height:1.6;font-size:14px}
+.about{background:white;text-align:center}
+.about p{max-width:700px;margin:15px auto;color:#777083;line-height:1.8}
+.order{background:#f0ebff}
+.formbox{max-width:570px;margin:auto;background:white;padding:30px;border-radius:18px;box-shadow:0 8px 30px #30205b0b}
+label{display:block;font-weight:bold;font-size:14px;margin:17px 0 8px}
+input,select{width:100%;padding:14px;border:1px solid #ddd5ed;border-radius:8px;font-size:15px;background:white}
+input[type=file]{padding:11px}
+.note{font-size:12px;color:#777;margin-top:8px;line-height:1.5}
+button{width:100%;margin-top:22px}
+#message{margin-top:15px;text-align:center;font-size:14px;line-height:1.6}
+footer{padding:30px;text-align:center;background:#211b35;color:white;font-size:13px}
+@media(max-width:500px){nav a{margin-left:9px;font-size:12px}.hero{padding:60px 6%}section{padding:50px 6%}.formbox{padding:22px}}
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">WriteWise.</div>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#process">How it works</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#contact" class="btn">Get Started</a>
-  </nav>
+<div class="logo">WriteWise.</div>
+<nav>
+<a href="#about">About</a>
+<a href="#features">Features</a>
+<a href="#order">Order</a>
+</nav>
 </header>
 
-<main>
+<div class="hero">
+<span class="tag">YOUR HANDWRITING, YOUR STORY</span>
+<h1>Discover More<br>About Your Writing.</h1>
+<p>Your handwriting is uniquely yours. Explore a personalised handwriting report with observations and reflective insights about your writing style.</p>
+<a href="#order" class="btn">Get Your Report →</a>
+</div>
 
-<section class="hero">
-  <div>
-    <div class="tag">Welcome to WriteWise</div>
-    <h1>Discover more about yourself.</h1>
-    <p>
-      Your handwriting is uniquely yours. Share a sample
-      and receive a personalised handwriting-based interpretation
-      for entertainment and personal interest.
-    </p>
-    <div class="actions">
-      <a class="btn" href="#pricing">Explore the service</a>
-      <a class="btn secondary" href="#process">How it works</a>
-    </div>
-  </div>
-
-  <div class="art">
-    <div class="paper">
-      Every page tells a story...
-      <br>
-      Every person is unique.
-      <small>YOUR PERSONAL WRITEWISE EXPERIENCE</small>
-    </div>
-  </div>
+<section id="features">
+<h2 class="heading">Your Personalised Report</h2>
+<p class="sub">A closer look at your handwriting, presented in a simple and engaging report.</p>
+<div class="cards">
+<div class="card">
+<div class="symbol">✍️</div>
+<h3>Writing Insights</h3>
+<p>Explore interesting observations about your handwriting.</p>
+</div>
+<div class="card">
+<div class="symbol">📄</div>
+<h3>Personalised Report</h3>
+<p>Receive a report prepared around the handwriting sample you submit.</p>
+</div>
+<div class="card">
+<div class="symbol">✨</div>
+<h3>Unique Experience</h3>
+<p>Discover different features and characteristics of your writing.</p>
+</div>
+</div>
 </section>
 
-<section id="about">
-  <div class="heading">
-    <div class="tag">About us</div>
-    <h2>A personalised experience</h2>
-    <p>
-      WriteWise offers personalised interpretations based on
-      the handwriting sample you share with us.
-    </p>
-  </div>
-
-  <div class="cards">
-    <div class="card">
-      <div class="number">01</div>
-      <h3>Personalised</h3>
-      <p>Receive an interpretation prepared for your submitted sample.</p>
-    </div>
-    <div class="card">
-      <div class="number">02</div>
-      <h3>Simple process</h3>
-      <p>Share your handwriting and place your order through WhatsApp.</p>
-    </div>
-    <div class="card">
-      <div class="number">03</div>
-      <h3>Digital delivery</h3>
-      <p>Receive your report through WhatsApp or email.</p>
-    </div>
-  </div>
+<section class="about" id="about">
+<h2 class="heading">About WriteWise</h2>
+<p>WriteWise makes handwriting exploration interesting through personalised reports. Every report is designed to give you an engaging perspective on your writing.</p>
+<p>Our observations are for personal interest and self-reflection, not scientific personality or psychological assessments.</p>
 </section>
 
-<section id="process" class="soft">
-  <div class="heading">
-    <div class="tag">The process</div>
-    <h2>How WriteWise works</h2>
-    <p>Getting started is simple and straightforward.</p>
-  </div>
+<section class="order" id="order">
+<h2 class="heading">Get Your Personalised Report</h2>
+<p class="sub">Fill in your details and submit your handwriting sample.</p>
 
-  <div class="steps">
-    <div class="step">
-      <span>1</span>
-      <div>
-        <h3>Contact us</h3>
-        <p>Start your order through our WhatsApp contact.</p>
-      </div>
-    </div>
-    <div class="step">
-      <span>2</span>
-      <div>
-        <h3>Share your handwriting</h3>
-        <p>Send a clear photograph directly through WhatsApp.</p>
-      </div>
-    </div>
-    <div class="step">
-      <span>3</span>
-      <div>
-        <h3>Complete payment</h3>
-        <p>Our team will share the UPI payment details and confirm your order.</p>
-      </div>
-    </div>
-    <div class="step">
-      <span>4</span>
-      <div>
-        <h3>Receive your report</h3>
-        <p>Your digital report will be delivered through WhatsApp or email.</p>
-      </div>
-    </div>
-  </div>
+<div class="formbox">
+<form id="orderForm">
+<label>Your Name</label>
+<input name="customer_name" type="text" maxlength="100" placeholder="Enter your name" required>
+
+<label>Phone Number</label>
+<input name="phone" type="tel" maxlength="25" placeholder="Enter phone number" required>
+
+<label>Email (Optional)</label>
+<input name="email" type="email" maxlength="254" placeholder="Enter email address">
+
+<label>Preferred Delivery</label>
+<select name="delivery_method" required>
+<option value="">Select delivery method</option>
+<option value="WhatsApp">WhatsApp</option>
+<option value="Email">Email</option>
+</select>
+
+<label>Upload Handwriting Photo</label>
+<input name="handwriting_photo" type="file" accept="image/jpeg,image/png,image/webp" required>
+<p class="note">Accepted formats: JPG, PNG and WebP. Maximum file size: 5 MB. Please upload a clear sample without sensitive personal information.</p>
+
+<button class="btn" type="submit" id="submitBtn">Submit My Order →</button>
+<div id="message" role="status"></div>
+</form>
+</div>
 </section>
-
-<section id="pricing">
-  <div class="heading">
-    <div class="tag">Simple pricing</div>
-    <h2>One simple price</h2>
-    <p>Start your personalised WriteWise experience.</p>
-  </div>
-
-  <div class="price-card">
-    <h3>Personalised Report</h3>
-    <div class="price">₹200</div>
-    <p>One personalised handwriting-based interpretation.</p>
-    <a class="btn" id="orderButton" href="#">Order via WhatsApp</a>
-  </div>
-</section>
-
-<section class="soft">
-  <div class="heading">
-    <div class="tag">Our approach</div>
-    <h2>A unique experience</h2>
-    <p>
-      Discover a different way to explore handwriting
-      through a personalised interpretation.
-    </p>
-    <div class="disclaimer">
-      Handwriting-based personality interpretation is not
-      scientifically validated. Our reports are for entertainment
-      and personal interest only. They are not psychological
-      assessments, medical advice or a reliable way to determine
-      someone's personality, abilities or future.
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="tag" style="color:#bbaaff">Get in touch</div>
-  <h2>Let's get started.</h2>
-  <p>Have a question or want to place an order? Contact WriteWise.</p>
-  <a class="btn" id="contactButton" href="#">Contact us on WhatsApp</a>
-  <br>
-  <a class="email" id="emailLink" href="#">Email WriteWise</a>
-</section>
-
-</main>
 
 <footer>
-  <div class="logo">WriteWise.</div>
-  <p>Personalised handwriting interpretations.</p>
-  <p>© <span id="year"></span> WriteWise. All rights reserved.</p>
+<h3>WriteWise.</h3>
+<p style="margin-top:10px">Your handwriting. Your story.</p>
+<p style="margin-top:12px">© 2027 WriteWise. All rights reserved.</p>
 </footer>
 
 <script>
-const BUSINESS_EMAIL = "writewise.reports@gmail.com";
-const WHATSAPP_NUMBER = "919008130752";
+const FUNCTION_URL = "https://bgyqalhietudadtjkqan.supabase.co/functions/v1/Submit-order";
 
-const message = encodeURIComponent(
-  "Hello WriteWise! I would like to know more about the personalised handwriting report. Please share the ordering details."
-);
+const form = document.getElementById("orderForm");
+const message = document.getElementById("message");
+const submitBtn = document.getElementById("submitBtn");
 
-const whatsappLink =
-  "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + message;
+form.addEventListener("submit", async (event) => {
+event.preventDefault();
 
-document.getElementById("orderButton").href = whatsappLink;
-document.getElementById("contactButton").href = whatsappLink;
+const photo = form.elements.handwriting_photo.files[0];
 
-document.getElementById("emailLink").href =
-  "mailto:" + BUSINESS_EMAIL;
+if (!photo) {
+message.textContent = "Please select a handwriting photo.";
+return;
+}
 
-document.getElementById("emailLink").textContent =
-  BUSINESS_EMAIL;
+if (photo.size > 5 * 1024 * 1024) {
+message.textContent = "Photo must be smaller than 5 MB.";
+return;
+}
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+if (!["image/jpeg","image/png","image/webp"].includes(photo.type)) {
+message.textContent = "Please upload JPG, PNG or WebP.";
+return;
+}
+
+if (FUNCTION_URL.includes("PASTE_YOUR")) {
+message.textContent = "Website connection needs configuration.";
+return;
+}
+
+submitBtn.disabled = true;
+submitBtn.textContent = "Submitting...";
+message.textContent = "";
+
+try {
+const response = await fetch(FUNCTION_URL, {
+method: "POST",
+body: new FormData(form)
+});
+
+const result = await response.json();
+
+if (!response.ok || !result.success) {
+throw new Error(result.error || "Submission failed.");
+}
+
+message.textContent = "Your order has been submitted successfully!";
+form.reset();
+
+} catch (error) {
+message.textContent = error.message || "Unable to submit. Please try again.";
+} finally {
+submitBtn.disabled = false;
+submitBtn.textContent = "Submit My Order →";
+}
+});
 </script>
 
 </body>
