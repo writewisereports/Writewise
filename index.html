@@ -33,6 +33,7 @@ label{display:block;font-weight:bold;font-size:14px;margin:17px 0 8px}
 input,select{width:100%;padding:14px;border:1px solid #ddd5ed;border-radius:8px;font-size:15px;background:white}
 input[type=file]{padding:11px}
 .note{font-size:12px;color:#777;margin-top:8px;line-height:1.5}
+.price-note{background:#f7f3ff;border:1px solid #e7ddff;padding:16px;border-radius:10px;margin:20px 0;text-align:center;line-height:1.6;color:#51436e}
 button{width:100%;margin-top:22px}
 #message{margin-top:15px;text-align:center;font-size:14px;line-height:1.6}
 footer{padding:30px;text-align:center;background:#211b35;color:white;font-size:13px}
@@ -90,6 +91,11 @@ footer{padding:30px;text-align:center;background:#211b35;color:white;font-size:1
 <p class="sub">Fill in your details and submit your handwriting sample.</p>
 
 <div class="formbox">
+<div class="price-note">
+<strong>Nominal Pricing</strong>
+<p>Pricing will be confirmed after reviewing your order.</p>
+</div>
+
 <form id="orderForm">
 <label>Your Name</label>
 <input name="customer_name" type="text" maxlength="100" placeholder="Enter your name" required>
@@ -124,7 +130,14 @@ footer{padding:30px;text-align:center;background:#211b35;color:white;font-size:1
 </footer>
 
 <script>
+/*
+IMPORTANT:
+Keep your existing working FUNCTION_URL and publishable key
+from your current GitHub index.html.
+Do not use your service-role key here.
+*/
 const FUNCTION_URL = "https://bgyqalhietudadtjkqan.supabase.co/functions/v1/Submit-order";
+const PUBLISHABLE_KEY = "sb_publishable_gkouroD2r1fYkHz8UX8VVg_NvtfDFhq";
 
 const form = document.getElementById("orderForm");
 const message = document.getElementById("message");
@@ -150,7 +163,7 @@ message.textContent = "Please upload JPG, PNG or WebP.";
 return;
 }
 
-if (FUNCTION_URL.includes("PASTE_YOUR")) {
+if (FUNCTION_URL.startsWith("KEEP_") || PUBLISHABLE_KEY.startsWith("KEEP_")) {
 message.textContent = "Website connection needs configuration.";
 return;
 }
@@ -163,7 +176,7 @@ try {
 const response = await fetch(FUNCTION_URL, {
 method: "POST",
 headers: {
-"apikey": "sb_publishable_gkouroD2r1fYkHz8UX8VVg_NvtfDFhq"
+"apikey": PUBLISHABLE_KEY
 },
 body: new FormData(form)
 });
@@ -174,7 +187,7 @@ if (!response.ok || !result.success) {
 throw new Error(result.error || "Submission failed.");
 }
 
-message.textContent = "Your order has been submitted successfully!";
+message.textContent = "Your order has been submitted successfully! Our team will contact you regarding pricing.";
 form.reset();
 
 } catch (error) {
